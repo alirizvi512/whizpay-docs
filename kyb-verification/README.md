@@ -1,0 +1,16 @@
+# KYB verification
+
+* [How verification works](how-verification-works.md)
+* [Step 1 — Business Info](step-1-business-info.md)
+* [Step 2 — Operations & Financials](step-2-operations-financials.md)
+* [High-risk business activities](high-risk-business-activities.md)
+* [Transmitting customer funds](transmitting-customer-funds.md)
+* [Step 3 — Documents](step-3-documents.md)
+* [Step 4 — UBO Details](step-4-ubo-details.md)
+* [Owner identity and address documents](owner-identity-and-address-documents.md)
+* [Step 5 — Review](step-5-review.md)
+* [Review outcomes](review-outcomes.md)
+* [Requests for Information (RFI)](requests-for-information-rfi.md)
+* [Responding to an RFI](responding-to-an-rfi.md)
+* [Common reasons for delay](common-reasons-for-delay.md)
+* [Frequently asked questions — KYB](frequently-asked-questions-kyb.md)
